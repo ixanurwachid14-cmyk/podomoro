@@ -1,0 +1,20 @@
+---
+---
+<footer class="bg-brand-dark text-white py-8 border-t border-gray-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+    <div class="mb-4 md:mb-0 text-center md:text-left">
+      <span class="text-2xl font-bold tracking-wider text-brand-yellow">PODOMORO</span>
+      <p class="text-gray-400 text-sm mt-1">Mie Ayam, Bakso Urat &amp; Soto</p>
+    </div>
+    <div class="text-gray-400 text-sm">
+      &copy; <span id="year"></span> Warung Podomoro. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script is:inline>
+  const yearEl = document.getElementById('year');
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
+</script>
